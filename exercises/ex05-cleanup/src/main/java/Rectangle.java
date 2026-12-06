@@ -2,46 +2,46 @@
  * A rectangle with a width and height that can be scaled.
  */
 public class Rectangle {
-    private double width;
-    private double height;
+  private double width;
+  private double height;
 
-    /**
-     * Creates a rectangle with the given dimensions.
-     *
-     * @param width the rectangle's width
-     * @param height the rectangle's height
-     */
-    public Rectangle(double width, double height) {
-        this.width = width;
-        this.height = height;
-    }
+  /**
+   * Creates a rectangle with the given dimensions.
+   *
+   * @param width the rectangle's width
+   * @param height the rectangle's height
+   */
+  public Rectangle(double width, double height) {
+    this.width = width;
+    this.height = height;
+  }
 
-    /**
-     * Returns the rectangle's area.
-     *
-     * @return width multiplied by height
-     */
-    public double area() {
-        return width * height;
-    }
+  /**
+   * Returns the rectangle's area.
+   *
+   * @return width multiplied by height
+   */
+  public double area() {
+    return width * height;
+  }
 
-    /**
-     * Scales both dimensions by the given factor.
-     *
-     * @param factor the amount by which to scale each dimension
-     */
-    public void scale(double factor) {
-        width = width * factor;
-        height = height * factor;
-    }
+  /**
+   * Scales both dimensions by the given factor.
+   *
+   * @param factor the amount by which to scale each dimension
+   */
+  public void scale(double factor) {
+    width = width * factor;
+    height = height * factor;
+  }
 
-    /**
-     * Returns whether this rectangle has a larger area than another rectangle.
-     *
-     * @param other the rectangle to compare with
-     * @return true if this rectangle has a larger area
-     */
-    public boolean isLargerThan(Rectangle other) {
-        return area() > other.area();
-    }
+  /**
+   * Returns whether this rectangle has a larger area than another rectangle.
+   *
+   * @param other the rectangle to compare with
+   * @return true if this rectangle has a larger area
+   */
+  public boolean isLargerThan(Rectangle other) {
+    return area() > other.area();
+  }
 }
